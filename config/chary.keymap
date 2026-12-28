@@ -59,98 +59,84 @@
             bindings = <&boot_hold 0 0>;
             key-positions = <0 12>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_boot_rh {
             bindings = <&boot_hold 0 0>;
             key-positions = <11 23>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_pageup_rh {
-            binding = <&kp PAGE_UP>;
+            bindings = <&kp PAGE_UP>;
             key-positions = <18 19 20>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_home_rh {
-            binding = <&kp HOME>;
+            bindings = <&kp HOME>;
             key-positions = <18 19>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_end_rh {
-            binding = <&kp END>;
+            bindings = <&kp END>;
             key-positions = <19 20>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_pagedown_rh {
-            binding = <&kp PAGE_DOWN>;
+            bindings = <&kp PAGE_DOWN>;
             key-positions = <18 20>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_up_rh {
-            binding = <&kp UP_ARROW>;
+            bindings = <&kp UP_ARROW>;
             key-positions = <30 31 32>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_left_rh {
-            binding = <&kp LEFT_ARROW>;
+            bindings = <&kp LEFT_ARROW>;
             key-positions = <30 31>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_right_rh {
-            binding = <&kp RIGHT_ARROW>;
+            bindings = <&kp RIGHT_ARROW>;
             key-positions = <31 32>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_down_rh {
-            binding = <&kp DOWN_ARROW>;
+            bindings = <&kp DOWN_ARROW>;
             key-positions = <30 32>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_lclk_rh {
-            binding = <&mkp LCLK>;
+            bindings = <&mkp LCLK>;
             key-positions = <42 43>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_rclk_rh {
-            binding = <&mkp RCLK>;
+            bindings = <&mkp RCLK>;
             key-positions = <43 44>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_mclk_rh {
-            binding = <&mkp MCLK>;
+            bindings = <&mkp MCLK>;
             key-positions = <43 44 45>;
             layers = <0>;
-            timeout-ms = <50>;
         };
 
         combo_m4_rh {
-            binding = <&mkp MB4>;
+            bindings = <&mkp MB4>;
             key-positions = <43 45>;
             layers = <0>;
-            timeout-ms = <50>;
         };
     };
 
