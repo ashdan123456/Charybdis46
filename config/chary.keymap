@@ -40,13 +40,12 @@
             #binding-cells = <0>;
             tapping-term-ms = <200>;
             bindings = <&kp KP_MULTIPLY>, <&kp KP_DIVIDE>;
-
         };
 
-        // Usage: &boot_hold (Holding for 3 seconds will enter bootloader, otherwise nothing)
+        // Usage: &boot_hold 0 0 (Holding for 3 seconds will enter bootloader, otherwise nothing)
         boot_hold: behavior_bootloader_hold {
             compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <0>;
+            #binding-cells = <2>;
             flavor = "tap-preferred";
             tapping-term-ms = <3000>;
             bindings = <&bootloader>, <&none>;
@@ -57,14 +56,14 @@
         compatible = "zmk,combos";
 
         combo_boot_lh {
-            bindings = <&boot_hold>;
+            bindings = <&boot_hold 0 0>;
             key-positions = <0 12>;
             layers = <0>;
             timeout-ms = <50>;
         };
 
         combo_boot_rh {
-            bindings = <&boot_hold>;
+            bindings = <&boot_hold 0 0>;
             key-positions = <11 23>;
             layers = <0>;
             timeout-ms = <50>;
