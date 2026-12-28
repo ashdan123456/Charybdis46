@@ -22,7 +22,6 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
-            tapping-term-ms = <200>;
             bindings = <&mo>, <&tog>;
         };
 
@@ -30,7 +29,6 @@
         td_plus_minus: behavior_tap_dance_plus_minus {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
             bindings = <&kp KP_PLUS>, <&kp KP_MINUS>;
         };
 
@@ -38,7 +36,6 @@
         td_multi_divide: behavior_tap_dance_multi_divide {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
             bindings = <&kp KP_MULTIPLY>, <&kp KP_DIVIDE>;
         };
 
@@ -49,15 +46,6 @@
             flavor = "tap-preferred";
             tapping-term-ms = <3000>;
             bindings = <&bootloader>, <&none>;
-        };
-
-        // Usage: &numlk_hold 0 0 (Holding for 1 seconds will toggle num lock, otherwise key pad 5)
-        numlk_hold: behavior_numlk_hold {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <1000>;
-            bindings = <&kp LNLCK>, <&kp KP_N5>;
         };
     };
 
@@ -179,10 +167,10 @@
         additional {
             display-name = "Additional";
             bindings = <
-&kp F12  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5        &kp F6     &kp F7       &kp F8     &kp F9            &kp F10     &kp F11
-&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N7  &kp KP_N8    &kp KP_N9  &td_plus_minus    &kp LBRC    &kp RBRC
-&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N4  &numlk_hold  &kp KP_N6  &td_multi_divide  &kp HOME    &kp END
-&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N1  &kp KP_N2    &kp KP_N3  &kp KP_N0         &kp KP_DOT  &trans
+&kp F12  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5        &kp F6     &kp F7             &kp F8     &kp F9            &kp F10     &kp F11
+&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N7  &kp KP_N8          &kp KP_N9  &td_plus_minus    &kp LBRC    &kp RBRC
+&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N4  &mt KP_NLCK KP_N5  &kp KP_N6  &td_multi_divide  &kp HOME    &kp END
+&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N1  &kp KP_N2          &kp KP_N3  &kp KP_N0         &kp KP_DOT  &trans
                          &trans  &trans  &trans        &trans     &trans
                                  &trans  &trans        &trans
             >;
