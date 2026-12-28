@@ -12,7 +12,7 @@
     24 25 26 27 28 29    30 31 32 33 34 35
     36 37 38 39 40 41    42 43 44 45 46 47
              50 49 48    54 53
-                51 52    55 
+                51 52    55
 */
 
 / {
@@ -31,8 +31,8 @@
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <2>;
             tapping-term-ms = <200>;
-            bindings = <&kp, <&kp>;
-        }
+            bindings = <&kp>, <&kp>;
+        };
 
         // Usage: &boot_hold (Holding for 3 seconds will enter bootloader, otherwise nothing)
         boot_hold: bootloader_hold {
@@ -52,98 +52,98 @@
             key-positions = <0 12>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_boot_rh {
             bindings = <&boot_hold>;
             key-positions = <11 23>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_pageup_rh {
             binding = <&kp PAGE_UP>;
             key-positions = <18 19 20>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_home_rh {
             binding = <&kp HOME>;
             key-positions = <18 19>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_end_rh {
             binding = <&kp END>;
             key-positions = <19 20>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_pagedown_rh {
             binding = <&kp PAGE_DOWN>;
             key-positions = <18 20>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_up_rh {
             binding = <&kp UP_ARROW>;
             key-positions = <30 31 32>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_left_rh {
             binding = <&kp LEFT_ARROW>;
             key-positions = <30 31>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_right_rh {
             binding = <&kp RIGHT_ARROW>;
             key-positions = <31 32>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_down_rh {
             binding = <&kp DOWN_ARROW>;
             key-positions = <30 32>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_lclk_rh {
             binding = <&mkp LCLK>;
             key-positions = <42 43>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_rclk_rh {
             binding = <&mkp RCLK>;
             key-positions = <43 44>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_mclk_rh {
             binding = <&mkp MCLK>;
             key-positions = <43 44 45>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
 
         combo_m4_rh {
             binding = <&mkp MB4>;
             key-positions = <43 45>;
             layers = <0>;
             timeout-ms = <50>;
-        }
+        };
     };
 
     keymap {
@@ -174,7 +174,7 @@
         };
 
         additional {
-            label = "ADDITIONAL",
+            label = "ADDITIONAL";
             bindings = <
 &kp F12  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5        &kp F6     &kp F7     &kp F8     &kp F9                      &kp F10     &kp F11
 &trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N7  &kp KP_N8  &kp KP_N9  &td2 KP_PLUS KP_MINUS       &kp LBRC    &kp RBRC
