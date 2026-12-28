@@ -11,8 +11,8 @@
     12 13 14 15 16 17    18 19 20 21 22 23
     24 25 26 27 28 29    30 31 32 33 34 35
     36 37 38 39 40 41    42 43 44 45 46 47
-             50 49 48    54 53
-                51 52    55
+             50 49 48    54 55
+                51 52    53
 */
 
 / {
@@ -49,6 +49,15 @@
             flavor = "tap-preferred";
             tapping-term-ms = <3000>;
             bindings = <&bootloader>, <&none>;
+        };
+
+        // Usage: &numlk_hold 0 0 (Holding for 1 seconds will toggle num lock, otherwise key pad 5)
+        numlk_hold: behavior_numlk_hold {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <1000>;
+            bindings = <&kp LNLCK>, <&kp KP_N5>;
         };
     };
 
@@ -156,7 +165,7 @@
         };
 
         scroll {
-            display-name = "Scrol";
+            display-name = "Scroll";
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans        &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans        &trans  &trans  &trans  &trans  &trans  &trans
@@ -170,10 +179,10 @@
         additional {
             display-name = "Additional";
             bindings = <
-&kp F12  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5        &kp F6     &kp F7     &kp F8     &kp F9            &kp F10     &kp F11
-&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N7  &kp KP_N8  &kp KP_N9  &td_plus_minus    &kp LBRC    &kp RBRC
-&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N4  &kp KP_N5  &kp KP_N6  &td_multi_divide  &kp HOME    &kp END
-&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_N0         &kp KP_DOT  &trans
+&kp F12  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5        &kp F6     &kp F7       &kp F8     &kp F9            &kp F10     &kp F11
+&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N7  &kp KP_N8    &kp KP_N9  &td_plus_minus    &kp LBRC    &kp RBRC
+&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N4  &numlk_hold  &kp KP_N6  &td_multi_divide  &kp HOME    &kp END
+&trans   &trans  &trans  &trans  &trans  &trans        &kp KP_N1  &kp KP_N2    &kp KP_N3  &kp KP_N0         &kp KP_DOT  &trans
                          &trans  &trans  &trans        &trans     &trans
                                  &trans  &trans        &trans
             >;
