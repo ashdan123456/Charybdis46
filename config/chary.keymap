@@ -22,6 +22,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
+            tapping-term-ms = <200>;
             bindings = <&mo>, <&tog>;
         };
 
@@ -29,6 +30,7 @@
         td_plus_minus: behavior_tap_dance_plus_minus {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
+            tapping-term-ms = <200>;
             bindings = <&kp KP_PLUS>, <&kp KP_MINUS>;
         };
 
@@ -36,6 +38,7 @@
         td_multi_divide: behavior_tap_dance_multi_divide {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
+            tapping-term-ms = <200>;
             bindings = <&kp KP_MULTIPLY>, <&kp KP_DIVIDE>;
         };
 
