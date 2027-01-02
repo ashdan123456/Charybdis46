@@ -67,69 +67,75 @@
             layers = <0>;
         };
 
+        combo_play_rh {
+            bindings = <&kp K_PLAY_PAUSE>;
+            key-positions = <10 11>;
+            layers = <9>;
+        };
+
         combo_pageup_rh {
             bindings = <&kp PAGE_UP>;
-            key-positions = <18 19 20>;
+            key-positions = <19 20 21>;
             layers = <0>;
         };
 
         combo_home_rh {
             bindings = <&kp HOME>;
-            key-positions = <18 19>;
+            key-positions = <19 20>;
             layers = <0>;
         };
 
         combo_end_rh {
             bindings = <&kp END>;
-            key-positions = <19 20>;
+            key-positions = <20 21>;
             layers = <0>;
         };
 
         combo_pagedown_rh {
             bindings = <&kp PAGE_DOWN>;
-            key-positions = <18 20>;
+            key-positions = <19 21>;
             layers = <0>;
         };
 
         combo_up_rh {
             bindings = <&kp UP_ARROW>;
-            key-positions = <30 31 32>;
+            key-positions = <31 32 33>;
             layers = <0>;
         };
 
         combo_left_rh {
             bindings = <&kp LEFT_ARROW>;
-            key-positions = <30 31>;
+            key-positions = <31 32>;
             layers = <0>;
         };
 
         combo_right_rh {
             bindings = <&kp RIGHT_ARROW>;
-            key-positions = <31 32>;
+            key-positions = <32 33>;
             layers = <0>;
         };
 
         combo_down_rh {
             bindings = <&kp DOWN_ARROW>;
-            key-positions = <30 32>;
-            layers = <0>;
-        };
-
-        combo_lclk_rh {
-            bindings = <&mkp LCLK>;
-            key-positions = <42 43>;
-            layers = <0>;
-        };
-
-        combo_rclk_rh {
-            bindings = <&mkp RCLK>;
-            key-positions = <43 44>;
+            key-positions = <31 33>;
             layers = <0>;
         };
 
         combo_mclk_rh {
             bindings = <&mkp MCLK>;
             key-positions = <43 44 45>;
+            layers = <0>;
+        };
+
+        combo_lclk_rh {
+            bindings = <&mkp LCLK>;
+            key-positions = <43 44>;
+            layers = <0>;
+        };
+
+        combo_rclk_rh {
+            bindings = <&mkp RCLK>;
+            key-positions = <44 45>;
             layers = <0>;
         };
 
@@ -143,18 +149,20 @@
     keymap {
         compatible = "zmk,keymap";
 
+        // Layer 0
         default_layer {
             display-name = "Base";
             bindings = <
-&mt GRAVE ESC  &kp N1  &kp N2  &kp N3    &kp N4       &kp N5          &kp N6    &kp N7    &kp N8     &kp N9   &kp N0    &kp EQUAL
-&mt CAPS TAB   &kp Q   &kp W   &kp E     &kp R        &kp T           &kp Y     &kp U     &kp I      &kp O    &kp P     &kp MINUS
-&kp LSHFT      &kp A   &kp S   &kp D     &kp F        &kp G           &kp H     &kp J     &kp K      &kp L    &kp SEMI  &kp APOS
-&kp LCTRL      &kp Z   &kp X   &kp C     &kp V        &kp B           &kp N     &kp M     &kp COMMA  &kp DOT  &kp FSLH  &kp BSLH
-                               &kp LALT  &kp SPACE    &kp LGUI        &kp BSPC  &kp ENTER
-                                         &mo_tog 2 3  &mo 1           &kp DEL
+&gresc        &kp N1  &kp N2  &kp N3    &kp N4       &kp N5          &kp N6    &kp N7    &kp N8     &kp N9   &kp N0    &kp EQUAL
+&mt CAPS TAB  &kp Q   &kp W   &kp E     &kp R        &kp T           &kp Y     &kp U     &kp I      &kp O    &kp P     &kp MINUS
+&kp LSHFT     &kp A   &kp S   &kp D     &kp F        &kp G           &kp H     &kp J     &kp K      &kp L    &kp SEMI  &kp APOS
+&kp LCTRL     &kp Z   &kp X   &kp C     &kp V        &kp B           &kp N     &kp M     &kp COMMA  &kp DOT  &kp FSLH  &kp BSLH
+                              &kp LALT  &kp SPACE    &kp LGUI        &kp BSPC  &kp ENTER
+                                        &mo_tog 2 3  &mo 1           &kp DEL
             >;
         };
 
+        // Layer 1
         scroll {
             display-name = "Scroll";
             bindings = <
@@ -167,6 +175,7 @@
             >;
         };
 
+        // Layer 2
         additional {
             display-name = "Additional";
             bindings = <
@@ -179,16 +188,50 @@
             >;
         };
 
+        // Layer 3
         game {
             display-name = "Game";
             bindings = <
-&kp N5  &mt GRAVE ESC  &kp N1  &kp N2  &kp N3  &kp N4        &trans  &trans     &trans     &trans     &trans  &trans
-&kp T   &kp TAB        &kp Q   &kp W   &kp E   &kp R         &trans  &trans     &trans     &trans     &trans  &trans
-&kp G   &kp LSHFT      &kp A   &kp S   &kp D   &kp F         &trans  &trans     &trans     &trans     &trans  &trans
-&kp B   &kp LCTRL      &kp Z   &kp X   &kp C   &kp V         &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans  &trans
-                               &trans  &trans  &trans        &trans  &trans
-                                       &trans  &trans        &trans
+&kp N5  &mt GRAVE ESC  &kp N1  &kp N2  &kp N3       &kp N4        &trans  &trans     &trans     &trans     &trans  &trans
+&kp T   &kp TAB        &kp Q   &kp W   &kp E        &kp R         &trans  &trans     &trans     &trans     &trans  &trans
+&kp G   &kp LSHFT      &kp A   &kp S   &kp D        &kp F         &trans  &trans     &trans     &trans     &trans  &trans
+&kp B   &kp LCTRL      &kp Z   &kp X   &kp C        &kp V         &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans  &trans
+                               &trans  &trans       &trans        &trans  &trans
+                                       &mo_tog 4 3  &trans        &trans
             >;
+        };
+
+        // Layer 4
+        game_upper {
+            display-name = "Game Upper";
+            bindings = <
+&kp N6    &kp N7    &kp N8     &kp N9   &kp N0    &kp EQUAL        &trans  &trans     &trans     &trans     &trans  &trans
+&kp Y     &kp U     &kp I      &kp O    &kp P     &kp MINUS        &trans  &trans     &trans     &trans     &trans  &trans
+&kp H     &kp J     &kp K      &kp L    &kp SEMI  &kp APOS         &trans  &trans     &trans     &trans     &trans  &trans
+&kp N     &kp M     &kp COMMA  &kp DOT  &kp FSLH  &kp BSLH         &trans  &trans     &trans     &trans     &trans  &trans
+                               &trans   &trans    &trans           &trans  &trans
+                                        &trans    &trans           &trans
+            >;
+        };
+
+        extra1 {
+            status = "reserved";
+        };
+
+        extra2 {
+            status = "reserved";
+        };
+
+        extra3 {
+            status = "reserved";
+        };
+
+        extra4 {
+            status = "reserved";
+        };
+
+        extra5 {
+            status = "reserved";
         };
     };
 };
